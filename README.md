@@ -1,4 +1,4 @@
-# OJT Batch 1: KIESER MySQL Store Database Activity 2
+# OJT Batch 2: Activity 2 ( MySQL Store Database ) 
 
 ## The Purpose of the Database
 The `ojt_store` is a database that is designed to model a simple e-commerce retail store application. It stores the store's details about customers, product inventory, customer purchase orders, and individual items within each order to accurately track sales transactions and inventory levels of the store.
